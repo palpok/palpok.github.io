@@ -1,0 +1,324 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#10121a">
+<title>PalPok Tools</title>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --bg: #10121a;
+    --card: #191c28;
+    --border: #292d3d;
+    --text: #f1f3fa;
+    --muted: #9299ad;
+    --accent: #8b7cff;
+}
+
+body {
+    font-family: Inter, "Segoe UI", Arial, sans-serif;
+    background:
+        radial-gradient(ellipse at 15% 0%, #28234c 0%, transparent 40%),
+        radial-gradient(ellipse at 90% 70%, #192c3d 0%, transparent 40%),
+        var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+    padding: 55px 20px;
+}
+
+.container {
+    max-width: 920px;
+    margin: auto;
+}
+
+header {
+    margin-bottom: 48px;
+}
+
+.logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: var(--accent);
+    margin-bottom: 20px;
+}
+
+.logo-icon {
+    width: 32px;
+    height: 32px;
+    display: grid;
+    place-items: center;
+    border-radius: 10px;
+    background: #29234e;
+    font-size: 18px;
+}
+
+h1 {
+    font-size: clamp(32px, 6vw, 46px);
+    letter-spacing: -1.5px;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.group {
+    margin-bottom: 36px;
+}
+
+.group-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 17px;
+}
+
+.group-icon {
+    width: 38px;
+    height: 38px;
+    display: grid;
+    place-items: center;
+    background: #22243a;
+    border: 1px solid var(--border);
+    border-radius: 11px;
+    font-size: 18px;
+}
+
+.group-title {
+    font-size: 17px;
+    font-weight: 650;
+}
+
+.group-count {
+    color: var(--muted);
+    font-size: 12px;
+    margin-left: auto;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 13px;
+}
+
+.tool {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    min-height: 88px;
+    padding: 17px;
+    border-radius: 15px;
+    border: 1px solid var(--border);
+    background: rgba(25, 28, 40, .88);
+    text-decoration: none;
+    color: var(--text);
+    transition: .2s ease;
+}
+
+.tool:hover {
+    transform: translateY(-3px);
+    border-color: var(--accent);
+    background: #202337;
+    box-shadow: 0 8px 28px #0003;
+}
+
+.tool-icon {
+    width: 46px;
+    height: 46px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    border-radius: 12px;
+    background: #292642;
+    font-size: 22px;
+}
+
+.tool-info {
+    min-width: 0;
+}
+
+.tool-name {
+    font-size: 15px;
+    font-weight: 650;
+    margin-bottom: 6px;
+}
+
+.tool-desc {
+    font-size: 12px;
+    color: var(--muted);
+}
+
+.arrow {
+    margin-left: auto;
+    color: #747c94;
+    font-size: 19px;
+    transition: .2s;
+}
+
+.tool:hover .arrow {
+    color: var(--accent);
+    transform: translateX(3px);
+}
+
+footer {
+    margin-top: 55px;
+    padding-top: 22px;
+    border-top: 1px solid var(--border);
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+footer a {
+    color: var(--accent);
+    text-decoration: none;
+}
+
+@media (max-width: 550px) {
+    body {
+        padding: 35px 16px;
+    }
+
+    header {
+        margin-bottom: 35px;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .group {
+        margin-bottom: 30px;
+    }
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+    <header>
+        <div class="logo">
+            <span class="logo-icon">⚡</span>
+            PALPOK TOOLS
+        </div>
+        <h1>My Tools.</h1>
+        <p class="subtitle">
+            Bộ công cụ trực tuyến cá nhân.<br>
+            Chọn công cụ để bắt đầu sử dụng.
+        </p>
+    </header>
+
+    <!-- LÀM KHUNG CHẬU -->
+    <section class="group">
+        <div class="group-header">
+            <div class="group-icon">🪴</div>
+            <div class="group-title">Làm khung chậu</div>
+            <span class="group-count">02 TOOLS</span>
+        </div>
+
+        <div class="grid">
+            <a class="tool" href="https://palpok.github.io/catchau/" target="_blank" rel="noopener noreferrer">
+                <div class="tool-icon">🪴</div>
+                <div class="tool-info">
+                    <div class="tool-name">Cắt chậu</div>
+                    <div class="tool-desc">Công cụ xử lý chậu</div>
+                </div>
+                <span class="arrow">↗</span>
+            </a>
+
+            <a class="tool" href="https://palpok.github.io/khungchau/" target="_blank" rel="noopener noreferrer">
+                <div class="tool-icon">📐</div>
+                <div class="tool-info">
+                    <div class="tool-name">Khung chậu</div>
+                    <div class="tool-desc">Thiết kế và xử lý khung chậu</div>
+                </div>
+                <span class="arrow">↗</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- ĐÓNG DẤU ẢNH VÀ VIDEO -->
+    <section class="group">
+        <div class="group-header">
+            <div class="group-icon">🖼️</div>
+            <div class="group-title">Đóng dấu ảnh & video</div>
+            <span class="group-count">03 TOOLS</span>
+        </div>
+
+        <div class="grid">
+            <a class="tool" href="https://palpok.github.io/tachhinh/" target="_blank" rel="noopener noreferrer">
+                <div class="tool-icon">✂️</div>
+                <div class="tool-info">
+                    <div class="tool-name">Tách hình</div>
+                    <div class="tool-desc">Công cụ tách hình ảnh</div>
+                </div>
+                <span class="arrow">↗</span>
+            </a>
+
+            <a class="tool" href="https://palpok.github.io/dauanh/" target="_blank" rel="noopener noreferrer">
+                <div class="tool-icon">🏷️</div>
+                <div class="tool-info">
+                    <div class="tool-name">Đóng dấu ảnh</div>
+                    <div class="tool-desc">Thêm watermark vào ảnh</div>
+                </div>
+                <span class="arrow">↗</span>
+            </a>
+
+            <a class="tool" href="https://palpok.github.io/dauvideo/" target="_blank" rel="noopener noreferrer">
+                <div class="tool-icon">🎬</div>
+                <div class="tool-info">
+                    <div class="tool-name">Đóng dấu video</div>
+                    <div class="tool-desc">Thêm watermark vào video</div>
+                </div>
+                <span class="arrow">↗</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- ĐÓNG DẤU IP -->
+    <section class="group">
+        <div class="group-header">
+            <div class="group-icon">🌐</div>
+            <div class="group-title">Đóng dấu IP</div>
+            <span class="group-count">01 TOOL</span>
+        </div>
+
+        <div class="grid">
+            <a class="tool" href="https://palpok.github.io/checkip/" target="_blank" rel="noopener noreferrer">
+                <div class="tool-icon">🔍</div>
+                <div class="tool-info">
+                    <div class="tool-name">Check IP</div>
+                    <div class="tool-desc">Kiểm tra thông tin IP</div>
+                </div>
+                <span class="arrow">↗</span>
+            </a>
+        </div>
+    </section>
+
+    <footer>
+        <span>© 2026 PalPok Tools</span>
+        <a href="https://github.com/palpok" target="_blank" rel="noopener noreferrer">
+            GitHub ↗
+        </a>
+    </footer>
+
+</div>
+</body>
+</html>
